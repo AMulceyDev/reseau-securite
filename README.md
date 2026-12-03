@@ -95,4 +95,4 @@ sudo docker exec vuln cat /tmp/pwned # dans le terminal 4
 
 ### Réf
 - CVE-2021-44228 (NVD) Apache Log4j Security Advisory
-- Application cible : `christophetd/log4shell-vulnerable-app`
+- Application cible : https://github.com/christophetd/log4shell-vulnerable-app
